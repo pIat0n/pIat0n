@@ -17,7 +17,7 @@
   <a href="https://raw.githubusercontent.com/pIat0n/pIat0n/main/svg/ice-chat.svg" title="Open the card and hover to reveal the prompt bar">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="./svg/ice-chat.svg#still">
-      <img src="./svg/ice-chat.svg" alt="Gemini MEPHEDRONE — a winter AI Studio parody with pixel snow, a rolled bill and a frosted chat bar" width="800" height="106">
+      <img src="./svg/ice-chat.svg" alt="Gemini MEPHEDRONE — a winter AI Studio parody with pixel snow, a rolled bill and a frosted chat bar" width="800">
     </picture>
   </a>
 </p>
